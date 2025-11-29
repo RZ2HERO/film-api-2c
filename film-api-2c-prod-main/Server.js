@@ -172,7 +172,7 @@ app.delete('/movies/:id', [authenticateToken, authorizeRole('admin')], async (re
 
 
 // === DIRECTOR ROUTES (TUGAS PRAKTIKUM) ===
-// (Mahasiswa harus me-refactor endpoint /directors dengan pola yang sama)
+// (Mahasiswa harus me-refactor endpoint /)
 
 
 app.use((req, res) => {
